@@ -1,0 +1,86 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{% static 'home.css' %}" />
+
+</head>
+<body>
+  {% include 'navbar.html' %}
+    <!-- Navbar -->
+  <!-- <header class="navbar">
+    <div class="logo">BOOK GALLERY</div>
+    <nav>
+      <ul class="nav-links">
+         {% if user.is_authenticated %}
+      <li>Welcome,<a href="{% url 'user_profile' %}" class="username-link">{{ user.username }}</a> 👋</li>
+       <li><a href="{% url 'register' %}">Registration</a></li>
+        <li><a href="{% url 'addbook' %}">Add Books</a></li>
+        <li><a href="{% url 'publicfeed' %}">Public Feed</a></li>
+        <li><a href="{% url 'orderslist' %}">Orders List</a></li>
+          <li><a href="{% url 'logout' %}">Logout</a></li>
+  {% else %}
+     <li><a href="{% url 'login' %}">Login</a></li>
+       <li><a href="{% url 'register' %}">Registration</a></li>
+        <li><a href="{% url 'addbook' %}">Add Books</a></li>
+        <li><a href="{% url 'publicfeed' %}">Public Feed</a></li>
+        <li><a href="{% url 'orderslist' %}">Orders List</a></li>
+  {% endif %}
+      </ul>
+    </nav>
+  </header> -->
+
+  <!-- Hero Section -->
+  <section class="hero">
+    
+    <div class="hero-overlay">
+      <div class="hero-content">
+      
+        <p> COME AND JOIN THE READING CLUB </p>
+        <h1> Enjoy the silence<br>in our reading room. </h1>
+        <a href="#" class="btn"> SEE MORE </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Books Section -->
+  <section class="books">
+    <h2>Books</h2>
+    <p>The most recent books that arrived in our bookstore.</p>
+
+    <!-- <div class="book-filter">
+      <button class="active">BEST SELLING</button>
+      <button>LATEST</button>
+      <button>SALE</button>
+    </div> -->
+ 
+  </section>
+
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+         {% for item in data %}
+  <div class="col">
+    <div class="card">
+      
+      <div class="card-body">
+        <h3 class="card-title">{{ item.title }}</h3>
+        <p class="card-text">{{ item.description }}</p>
+        <h4 class="card-price">{{ item.price }}</h4>
+      </div>
+    </div>
+  </div>
+  
+   {% endfor %}
+</div>
+
+  {% include 'footer.html' %}
+
+</body>
+</html>
+</body>
+</html>

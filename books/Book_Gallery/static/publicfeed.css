@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+/* 
+nav {
+  background-color: #343a40;
+  color: whitesmoke;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: #f8f9fa;
+  margin-right: 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #ffc107;
+}
+
+.nav-links{
+    display: contents;
+} */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f8f8;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: #6b2d5c;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #6b2d5c;
+}
+
+
+h2 {
+  margin: 0;
+  padding: 15px 0;
+  color: #fff !important;
+  background: rgba(0, 0, 0, 0.7);
+  text-align: center;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.hero {
+  height: 50vh;
+  background-image: url("https://www.daysoftheyear.com/cdn-cgi/image/dpr=1%2Cf=auto%2Cfit=cover%2Ch=1365%2Cq=85%2Cw=2048/wp-content/uploads/take-your-child-to-the-library-day1-scaled.jpg");
+  background-size: contain;
+  background-position: center;
+  position: relative;
+}
+
+.search-bar-container {
+  margin-top: -40px;
+  display: flex;
+  justify-content: center;
+  padding: 50px 50px;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  padding: 10px 20px;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.search-bar:focus-within {
+  border-color: #6b2d5c;
+  box-shadow: 0 0 0 3px rgba(107, 45, 92, 0.2);
+}
+
+.search-icon {
+  color: #999;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.search-bar input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  width: 100%;
+}
+
+.book-filter {
+  text-align: center;
+  margin-top:0px;
+}
+
+.book-filter button {
+  background-color: transparent;
+  border: 1px solid #ccc;
+  padding: 10px 25px;
+  margin: 0 8px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+.book-filter button.active,
+.book-filter button:hover {
+  background-color: #6b2d5c;
+  color: #fff;
+  border-color: #6b2d5c;
+}
+
+.book-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 20px 40px 40px;
+}
+
+.book-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.book-image img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.book-info {
+  padding: 15px;
+}
+
+.book-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.book-description {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.5;
+  height: 60px;
+  overflow: hidden;
+}
+
+.book-price {
+  font-weight: bold;
+  color: #6b2d5c;
+  margin-top: 10px;
+}
+
+.book-meta {
+  font-size: 0.8rem;
+  color: #777;
+  margin-top: 10px;
+}
+
+.no-books {
+  text-align: center;
+  color: #888;
+  font-size: 1rem;
+  margin: 20px 0;
+}
+
+.search-bar button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 15px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background-color: #0056b3;
+}
+
+.btn-buy{
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 8px 15px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+.btn-buy button:hover {
+  background-color: #0056b3;
+}

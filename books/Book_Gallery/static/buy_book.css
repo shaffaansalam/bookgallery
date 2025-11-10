@@ -1,0 +1,116 @@
+
+
+/* Form Fields */
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #ffefff;
+  font-weight: 600;
+  text-align: left;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #ff80ab;
+  box-shadow: 0 0 5px rgba(255, 128, 171, 0.4);
+}
+
+
+.message {
+  margin-top: 15px;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #fff;
+}
+
+/* General Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f9fc; /* Light background */
+    color: #333;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Main Confirmation Card Container */
+.buy-book-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+.buy-book-container h2 {
+    color: #2c3e50;
+    font-size: 1.8em;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #ecf0f1;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+/* Information Paragraphs */
+.buy-book-container p {
+    font-size: 1.1em;
+    padding: 8px 0;
+    border-bottom: 1px dashed #f0f0f0;
+}
+
+.buy-book-container p strong {
+    color: #555;
+    display: inline-block;
+    width: 150px; /* Align key labels */
+}
+
+/* Specific styling for the Price */
+.buy-book-container p:nth-child(2) { /* Targeting Price paragraph */
+    font-weight: 600;
+    color: #27ae60; /* Success color */
+    font-size: 1.3em;
+}
+.buy-book-container p:nth-child(2) strong {
+    color: #27ae60;
+}
+
+
+/* Styling for the Confirmation Button */
+.btn-primary {
+    /* Retaining the class name from your template */
+    display: block;
+    width: 100%;
+    padding: 15px 20px;
+    margin-top: 30px;
+    background-color: #3498db; /* Primary blue color */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    box-shadow: 0 4px 10px rgba(52, 152, 219, 0.4);
+}
